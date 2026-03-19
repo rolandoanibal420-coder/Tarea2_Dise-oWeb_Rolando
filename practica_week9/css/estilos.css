@@ -1,0 +1,47 @@
+:root {
+    --azul: #164a98;
+    --rojo: #d2232a;
+    --black: #232323;
+    --fuente: 'Lucida Sans', Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: var(--fuente);
+}
+
+
+label {
+    color: var(--azul);
+    display: block;
+    margin-top: 10px;
+}
+
+
+.input-error {
+    border: 20px solid var(--rojo);
+}
+
+#btnRegistrar {
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.swal2-confirm {
+    background-color: var(--fuscia) !important;
+}
+
+fieldset {
+    border: 1px solid black;
+    width: 450px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+input {
+display: block;
+    width: 95%;      
+    padding: 5px;        
+    border: 1px solid black;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <fieldset>
+        <legend>Registro de usuario</legend>
+
+        <fieldset>
+            <legend>Información personal</legend>
+            <div class="contenedor-input-etiqueta">
+                <label for="txtNombre">Nombre:</label>
+                <input type="text" id="txtNombre">
+            </div>
+
+            <div class="contenedor-input-etiqueta">
+                <label for="txtUsuario">Nombre de usuario:</label>
+                <input type="text" id="txtUsuario">
+            </div>
+        </fieldset>
+
+        <div class="contenedor-input-etiqueta">
+            <label for="txtPass">Contraseña:</label>
+            <input type="password" id="txtPass">
+        </div>
+
+        <div class="contenedor-input-etiqueta">
+            <label for="txtConfirmar">Confirmar contraseña:</label>
+            <input type="password" id="txtConfirmar">
+        </div>
+
+        <div align="right">
+            <button type="button" id="btnRegistrar">Registrar usuario</button>
+        </div>
+    </fieldset>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="java/js/registro.js"></script>
+</body>
+</html>
